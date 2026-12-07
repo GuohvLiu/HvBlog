@@ -7,4 +7,6 @@
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page",
   },
+  // Workers 构建以 wrangler preview 产出预览部署，缺这个块会直接以配置错误退出
+  "previews": {},
 }
