@@ -35,6 +35,7 @@
 - 部署改为 Cloudflare Workers 静态资源：`wrangler.jsonc` 指定 `dist`，`404.html` 作为未命中回退，`wrangler` 作为开发依赖固定版本。
 - 静态资源由 Worker 直接响应，PWA 的 `sw.js` 保持 no-cache。
 - 缓存与安全响应头改由仓库内 `public/_headers` 维护，CSP 从报告模式改为强制生效。
+- `public/.nojekyll` 移除，部署只走 Workers，不再保留 Pages 相关标记。
 
 ### 工程配置
 
