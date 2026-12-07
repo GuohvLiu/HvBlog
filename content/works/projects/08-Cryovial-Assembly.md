@@ -1,5 +1,5 @@
 ---
-date: '2024-3-12'
+date: '2024-03-12'
 title: '普通冻存管组装设备'
 github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg'
 external: ''

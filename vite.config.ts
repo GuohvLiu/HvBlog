@@ -113,7 +113,7 @@ export default defineConfig(({ mode }) => {
       // 预渲染时使用异步脚本，避免阻塞首屏解析
       script: 'async',
       formatting: 'minify',
-      // 目录式输出，静态托管可以直接按 /demo/ 访问，不必依赖扩展名重写
+      // 目录式输出，静态托管可以直接按 /archive 这样的地址访问，不必依赖扩展名重写
       dirStyle: 'nested',
       // 静态路由交给 vite-ssg，动态参数的全部先行剔除
       includedRoutes: (paths) => paths.filter((path) => !path.includes(':')),

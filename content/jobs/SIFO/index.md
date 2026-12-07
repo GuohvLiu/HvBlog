@@ -3,7 +3,7 @@ date: '2016-07'
 title: 'Mechanical Engineer'
 company: 'SIFO'
 location: '江苏·苏州'
-range: 'Nov. 2010 - July 2016'
+range: '2010.11 - 2016.07'
 url: 'https://www.sifo-ltd.com/'
 ---
 

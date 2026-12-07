@@ -57,12 +57,11 @@ import meAvif from '@/assets/images/me.avif'
 import meImage from '@/assets/images/me.jpg'
 import meWebp from '@/assets/images/me.webp'
 import { useReveal } from '@/composables/useReveal'
+import { skillList as skills } from '@/config/site'
 
 const { t } = useI18n()
 const revealTarget = ref<HTMLElement | null>(null)
 useReveal(revealTarget)
-
-const skills = ['JavaScript (ES6+)', 'TypeScript', 'Vue3', 'Node.js', 'Express', 'sqlite', 'Mysql']
 </script>
 
 <style scoped lang="scss">

@@ -30,6 +30,8 @@ export function isAppTheme(value: unknown): value is AppThemeId {
 
 export function resolveTheme(value: unknown): AppThemeId {
   if (isAppTheme(value)) return value
-  if (typeof value === 'string' && value in LEGACY_THEME_IDS) return LEGACY_THEME_IDS[value]
+  if (typeof value === 'string' && Object.hasOwn(LEGACY_THEME_IDS, value)) {
+    return LEGACY_THEME_IDS[value]
+  }
   return DEFAULT_THEME
 }

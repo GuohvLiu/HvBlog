@@ -7,6 +7,6 @@
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page",
   },
-  // 静态站点没有独立的预览运行时配置，空块即可
+  // Workers 构建以 wrangler preview 产出预览部署，缺这个块会直接以配置错误退出
   "previews": {},
 }

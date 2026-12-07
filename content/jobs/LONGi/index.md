@@ -3,7 +3,7 @@ date: '2022-03'
 title: 'R&D Director'
 company: 'LONGi'
 location: '江苏·泰州'
-range: 'March 2021 - March 2022'
+range: '2021.03 - 2022.03'
 url: 'https://www.LONGi.com/cn/'
 ---
 

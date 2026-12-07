@@ -16,15 +16,7 @@
       </p>
     </div>
     <div class="hero-line">
-      <a
-        v-show="myAchievement"
-        class="email-link"
-        :href="courseUrl"
-        target="_self"
-        rel="noreferrer"
-      >
-        {{ t('hero.courseCta') }}
-      </a>
+      <a class="email-link" href="#projects">{{ t('hero.projectsCta') }}</a>
     </div>
   </section>
 </template>
@@ -34,10 +26,6 @@ import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 const { t } = useI18n()
 const isMounted = ref(false)
-
-const courseUrl = '#projects'
-
-const myAchievement = true
 
 let revealTimer: number | undefined
 

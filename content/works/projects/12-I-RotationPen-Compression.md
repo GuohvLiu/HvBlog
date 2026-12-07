@@ -1,5 +1,5 @@
 ---
-date: '2025-7-25'
+date: '2025-07-25'
 title: '内旋式笔式注射器组装压合一体机'
 github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg'
 external: ''

@@ -1,5 +1,5 @@
 ---
-date: '2018-3-5'
+date: '2018-03-05'
 title: 'Apple Watch 项目组装、测试线'
 github: ''
 external: ''
