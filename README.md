@@ -110,22 +110,32 @@ PREVIEW_URL=http://localhost:4173 CHROME_PATH=/path/to/chrome-or-edge npm run vi
 
 ## 项目部署
 
-`npm run build` 产出 `dist/`，按 Cloudflare Workers 的静态资源方式发布：根目录 `wrangler.jsonc` 指定 `dist` 为资源目录，未命中地址回退到 `404.html`。
+站点是纯静态资源，托管在 Cloudflare Workers，由 Workers Builds 读仓库构建，本地不用打包上传。
 
-Workers Builds 设置：
+推送即发布，分两条路：
 
-- 构建命令：`npm run build`
-- 部署命令：`npx wrangler deploy`
-- 构建变量：`VITE_SITE_URL` 填正式域名，`VITE_CONTACT_EMAIL` 填联系邮箱，部署在子路径时另设 `VITE_BASE_PATH`。
+- 推 `main`：Workers Builds 拉代码、跑构建命令，再用部署命令发布到生产，线上就是 `main` 的产物。
+- 推其他分支（如 `develop`）：走预览构建，用 `wrangler preview` 按分支生成预览地址，PR 上能看到这次构建的结果。
 
-`canonical`、Open Graph 与 `sitemap` 都依赖 `VITE_SITE_URL`，上线前必须配置，其余变量见 `.env.example`。本地确认部署配置：
+面板里 Worker 的构建设置（设置 → 构建 → 构建配置）：
+
+- 生产分支 `main`，根目录 `/`
+- 构建命令 `npm run build`
+- 部署命令 `npx wrangler deploy`
+- 构建变量 `NODE_VERSION`、`VITE_SITE_URL`、`VITE_CONTACT_EMAIL`、`VITE_BASE_PATH`，其中 `VITE_SITE_URL` 填正式域名，部署在子路径时改 `VITE_BASE_PATH`
+
+`wrangler.jsonc` 把 `dist` 指定为资源目录，未命中的地址回退 `404.html`；`previews` 块供预览构建使用，删掉后分支构建会在部署阶段报配置错误。`canonical`、Open Graph 与 `sitemap` 都读 `VITE_SITE_URL`，构建变量里必须先配好，其余变量见 `.env.example`。
+
+需要手动发一次的场合是改面板配置想立刻生效、或者构建卡住要绕过去：
 
 ```bash
 npm run build
-npx wrangler deploy --dry-run
+npx wrangler deploy
 ```
 
-HSTS 在 Cloudflare 面板开启，其余响应头以 `public/_headers` 为准。
+首次使用先 `npx wrangler login`，也可以在环境里设 `CLOUDFLARE_API_TOKEN` 免交互。只想校验配置不真的发出去，跑 `npx wrangler deploy --dry-run`，CI 里也是这一步。仓库里的 GitHub Actions 只做格式、类型、构建与冒烟检查，不负责发布。
+
+自定义域名在 Worker 的「域」页绑定，`blog.guohv.com` 与 `hvblog.<子域>.workers.dev` 指向同一份资源。HSTS 在 Cloudflare 面板开启，其余响应头以 `public/_headers` 为准。
 
 ## 字体说明
 

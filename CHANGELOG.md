@@ -36,6 +36,7 @@
 - 静态资源由 Worker 直接响应，PWA 的 `sw.js` 保持 no-cache。
 - 缓存与安全响应头改由仓库内 `public/_headers` 维护，CSP 从报告模式改为强制生效。
 - `public/.nojekyll` 移除，部署只走 Workers，不再保留 Pages 相关标记。
+- 生产与预览分开构建：`main` 交给部署命令，其他分支交给 `wrangler preview`，并按分支产出预览地址，仓库补上对应的 `previews` 块。
 
 ### 工程配置
 
