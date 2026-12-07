@@ -1,5 +1,5 @@
 ---
-date: '2025-7-11'
+date: '2025-07-11'
 title: '滴盖超声波熔模焊接组装设备'
 github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pipe/drip-cap.jpeg'
 external: ''

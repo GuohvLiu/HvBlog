@@ -7,6 +7,4 @@
     "html_handling": "drop-trailing-slash",
     "not_found_handling": "404-page",
   },
-  // 静态站点没有独立的预览运行时配置，空块即可
-  "previews": {},
 }

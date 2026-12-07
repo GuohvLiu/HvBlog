@@ -1,5 +1,5 @@
 ---
-date: '2025-9-25'
+date: '2025-09-25'
 title: '卡式瓶视检下料装盒机'
 github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/Cartridge/bottle.jpeg'
 external: ''

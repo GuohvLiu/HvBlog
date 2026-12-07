@@ -4,6 +4,7 @@ import { APP_LOCALES, DEFAULT_LOCALE } from './locale'
 export const siteConfig = {
   name: import.meta.env.VITE_APP_TITLE || 'HvBlog',
   description: import.meta.env.VITE_APP_DESCRIPTION || 'HvBlog —— 个人简介、技术博客和项目介绍。',
+  author: 'Guohv Liu',
   url: (import.meta.env.VITE_SITE_URL || 'https://example.com').replace(/\/+$/, ''),
   repository: 'https://github.com/GuohvLiu/HvBlog',
   defaultLocale: DEFAULT_LOCALE as AppLocale,
@@ -51,3 +52,14 @@ export const email = import.meta.env.VITE_CONTACT_EMAIL || 'liu@guohv.com'
 
 /** 简历文件放在 public 下；没有素材时保持为空，导航入口自动隐藏 */
 export const resumeUrl = import.meta.env.VITE_RESUME_URL || ''
+
+/** 首页技能列表，展示顺序即数组顺序 */
+export const skillList = [
+  'JavaScript (ES6+)',
+  'TypeScript',
+  'Vue 3',
+  'Node.js',
+  'Express',
+  'SQLite',
+  'MySQL',
+]

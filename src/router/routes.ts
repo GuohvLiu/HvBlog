@@ -68,7 +68,7 @@ export function createLocaleRoutes(): RouteRecordRaw[] {
     if (a === b) return 0
     if (a === DEFAULT_LOCALE) return 1
     if (b === DEFAULT_LOCALE) return -1
-    return 0
+    return APP_LOCALES.indexOf(a) - APP_LOCALES.indexOf(b)
   })
 
   const fallbacks = localeOrder.map<RouteRecordRaw>((locale) => ({

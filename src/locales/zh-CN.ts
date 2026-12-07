@@ -36,7 +36,7 @@ const messages = {
     descriptionBefore: '专注于智能装备设备研发与制造。目前，我在',
     employer: ' 医疗智能装备 ',
     descriptionAfter: ' 领域致力于开发全自动 / 半自动 医疗零部件智能组装、智能检测等设备。',
-    courseCta: '看看我的作品！',
+    projectsCta: '看看我的作品！',
   },
   about: {
     heading: '我的信息',

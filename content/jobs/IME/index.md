@@ -3,7 +3,7 @@ date: '至今'
 title: 'General Manager'
 company: 'IME'
 location: '江苏·无锡'
-range: 'March 2022 - 至今'
+range: '2022.03 - 至今'
 url: '#'
 ---
 

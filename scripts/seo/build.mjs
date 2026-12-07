@@ -4,7 +4,7 @@ import { loadEnv } from 'vite'
 
 /**
  * 扫描预渲染产物生成 sitemap 与 robots。
- * 不再维护硬编码路由，新增页面只要生成 index.html 就会自动进入 sitemap。
+ * 路由不写死，新增页面只要生成 index.html 就会自动进入 sitemap。
  */
 const root = path.resolve(import.meta.dirname, '../..')
 const dist = path.join(root, 'dist')

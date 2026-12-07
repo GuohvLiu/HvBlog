@@ -12,8 +12,23 @@ const md = new MarkdownIt({ html: true, linkify: true, typographer: true })
 const env = loadEnv('production', root, '')
 const assetPrefix = (process.env.VITE_BASE_PATH || env.VITE_BASE_PATH || '/').replace(/\/+$/, '')
 
+function pad(value) {
+  return String(value).padStart(2, '0')
+}
+
+/** 统一补成 YYYY-MM-DD：字符串排序与 new Date 解析都依赖这个格式 */
 function dateString(value) {
-  return value instanceof Date ? value.toISOString().slice(0, 10) : String(value)
+  if (value instanceof Date) return value.toISOString().slice(0, 10)
+
+  const matched = String(value)
+    .trim()
+    .match(/^(\d{4})-(\d{1,2})(?:-(\d{1,2}))?$/)
+
+  if (!matched) return String(value)
+
+  const [, year, month, day] = matched
+
+  return `${year}-${pad(month)}-${pad(day ?? 1)}`
 }
 
 function stripSortFields(row) {

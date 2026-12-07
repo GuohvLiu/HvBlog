@@ -1,5 +1,5 @@
 ---
-date: '2023-10-7'
+date: '2023-10-07'
 title: '冻存管三码合一镭雕组装机'
 github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/cryovial/three-RQCode-laser.jpeg'
 external: ''

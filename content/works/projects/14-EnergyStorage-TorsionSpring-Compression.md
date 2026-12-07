@@ -1,5 +1,5 @@
 ---
-date: '2025-7-30'
+date: '2025-07-30'
 title: '内旋式笔式注射器蓄力簧组件蓄力组装机'
 github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg'
 external: ''

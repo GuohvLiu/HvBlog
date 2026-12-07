@@ -31,12 +31,12 @@ npm run build
 
 ## 内容改动
 
-`content/` 下是 Markdown 与图片，字段说明见 README 的「站点内容」。改完执行 `npm run content:build`，`src/content/home.json` 会重新生成，不要手工编辑它。
+`content/` 下是 Markdown 与图片，字段说明见 README 的「内容维护」。改完执行 `npm run content:build`，`src/content/home.json` 会重新生成，不要手工编辑它。
 
-新增内容时图片放 `content/works/<slug>/`、`content/code/<slug>/` 或 `public/files/`，文件名用小写连字符，避免空格与连续标点。
+新增内容时图片放 `content/works/featured/<slug>/`、`content/code/featured/<slug>/` 或 `public/files/`，文件名用小写连字符，避免空格与连续标点。
 
 ## 分支提交
 
-- 从 `main` 切分支，合并前保持单一主题。
-- 提交信息用「范围: 动作」的短句，例如 `archive: 修正窄屏卡片间距`。
+- 从 `develop` 切分支，合并回 `develop`，`main` 只接发布。合并前保持单一主题。
+- 提交信息按 Conventional Commits 写，例如 `fix(archive): 修正窄屏卡片间距`；类型用 `feat`、`fix`、`docs`、`chore` 等，`commit-msg` 钩子会校验。
 - PR 描述里写清改了什么、怎么验证，附截图更直观。

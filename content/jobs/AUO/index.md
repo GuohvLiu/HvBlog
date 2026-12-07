@@ -3,7 +3,7 @@ date: '2010-11'
 title: 'Equipment Engineer'
 company: 'AUO'
 location: '江苏·苏州'
-range: 'March 2010 - Nov. 2010'
+range: '2010.03 - 2010.11'
 url: 'https://www.auo.com/zh-CN'
 ---
 

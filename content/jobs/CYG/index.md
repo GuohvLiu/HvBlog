@@ -3,7 +3,7 @@ date: '2021-03'
 title: 'R&D Director'
 company: 'CYG'
 location: '江苏·苏州'
-range: 'August 2016 - March 2021'
+range: '2016.08 - 2021.03'
 url: 'https://www.cyg.com/'
 ---
 

@@ -1,5 +1,5 @@
 ---
-date: '2014-5-15'
+date: '2014-05-15'
 title: 'Iphone 射频线测试设备'
 github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/3C/RF-Cable.jpeg'
 external: ''

@@ -1,5 +1,5 @@
 ---
-date: '2012-7-10'
+date: '2012-07-10'
 title: 'Iphone 组装/测试设备'
 github: ''
 external: ''

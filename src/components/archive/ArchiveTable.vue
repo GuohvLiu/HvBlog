@@ -117,7 +117,7 @@ const revealTarget = ref<HTMLElement | null>(null)
 useReveal(revealTarget)
 
 function yearOf(date: string): number {
-  return new Date(date).getFullYear()
+  return Number(date.slice(0, 4))
 }
 </script>
 
