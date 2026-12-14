@@ -10,14 +10,6 @@
       </ul>
     </div>
 
-    <nav class="footer-friends">
-      <span class="footer-friends__label">{{ t('footer.friends') }}</span>
-      <template v-for="link in friendLinks" :key="link.url">
-        <span class="footer-friends__dot" aria-hidden="true">·</span>
-        <a :href="link.url" target="_blank" rel="noreferrer">{{ link.name }}</a>
-      </template>
-    </nav>
-
     <div class="footer-credit" tabindex="-1">
       <a
         class="footer-repo"
@@ -31,6 +23,20 @@
       <a class="footer-origin" :href="siteConfig.baseOn" target="_blank" rel="noopener noreferrer">
         {{ t('footer.basedOn') }}
       </a>
+
+      <nav class="footer-friends">
+        <a
+          v-for="link in friendLinks"
+          :key="link.url"
+          :href="link.url"
+          target="_blank"
+          rel="noreferrer"
+          :aria-label="link.name"
+          :data-tip="link.name"
+        >
+          <FriendIcon :name="link.icon" />
+        </a>
+      </nav>
     </div>
   </footer>
 </template>
@@ -38,6 +44,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import SocialIcon from '@/components/icons/SocialIcon.vue'
+import FriendIcon from '@/components/icons/FriendIcon.vue'
 import { friendLinks, siteConfig, visibleSocialLinks } from '@/config/site'
 
 const { t } = useI18n()
@@ -88,35 +95,70 @@ const { t } = useI18n()
 }
 
 .footer-friends {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: inline-flex;
   align-items: center;
-  gap: 0 0.75rem;
-  margin-bottom: 0.55rem;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid rgb(100 255 218 / 12%);
-  color: var(--light-slate);
-  font-family: var(--font-mono);
-  font-size: var(--fz-xxs);
-  line-height: 1.6;
-
-  &__label {
-    opacity: 0.6;
-  }
-
-  &__dot {
-    opacity: 0.4;
-  }
+  gap: 0.1rem;
+  margin-left: 0.4rem;
+  vertical-align: middle;
 
   a {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 0.25rem;
     color: var(--slate);
-    text-decoration: none;
-    transition: color 0.18s;
+    transition:
+      color 0.18s,
+      background-color 0.18s;
+
+    svg {
+      width: 1rem;
+      height: 1rem;
+    }
 
     &:hover,
     &:focus {
       color: var(--green);
+      background-color: rgb(100 255 218 / 8%);
+    }
+
+    /* 深色页脚上反过来用浅底深字，指上去才浮出来 */
+    &::after {
+      content: attr(data-tip);
+      position: absolute;
+      bottom: calc(100% + 0.45rem);
+      left: 50%;
+      padding: 0.15rem 0.45rem;
+      border-radius: 0.25rem;
+      background-color: var(--light-slate);
+      color: #0a192f;
+      font-size: 0.6875rem;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 2px);
+      transition:
+        opacity 0.18s,
+        transform 0.18s;
+    }
+
+    &:hover::after,
+    &:focus::after {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    &:last-child::after {
+      left: auto;
+      right: 0;
+      transform: translate(0, 2px);
+    }
+
+    &:last-child:hover::after,
+    &:last-child:focus::after {
+      transform: translate(0, 0);
     }
   }
 }

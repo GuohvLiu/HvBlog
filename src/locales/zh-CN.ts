@@ -19,7 +19,6 @@ const messages = {
   footer: {
     credit: 'Powered by Guohv',
     basedOn: 'Brittany',
-    friends: '友链',
   },
   seo: {
     homeTitle: 'Guohv Liu',
