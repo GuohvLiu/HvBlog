@@ -10,6 +10,14 @@
       </ul>
     </div>
 
+    <nav class="footer-friends">
+      <span class="footer-friends__label">{{ t('footer.friends') }}</span>
+      <template v-for="link in friendLinks" :key="link.url">
+        <span class="footer-friends__dot" aria-hidden="true">·</span>
+        <a :href="link.url" target="_blank" rel="noreferrer">{{ link.name }}</a>
+      </template>
+    </nav>
+
     <div class="footer-credit" tabindex="-1">
       <a
         class="footer-repo"
@@ -17,11 +25,11 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        <div>{{ t('footer.credit') }}</div>
+        {{ t('footer.credit') }}
       </a>
       <span>· </span>
       <a class="footer-origin" :href="siteConfig.baseOn" target="_blank" rel="noopener noreferrer">
-        <div>{{ t('footer.basedOn') }}</div>
+        {{ t('footer.basedOn') }}
       </a>
     </div>
   </footer>
@@ -30,7 +38,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import SocialIcon from '@/components/icons/SocialIcon.vue'
-import { siteConfig, visibleSocialLinks } from '@/config/site'
+import { friendLinks, siteConfig, visibleSocialLinks } from '@/config/site'
 
 const { t } = useI18n()
 </script>
@@ -79,6 +87,40 @@ const { t } = useI18n()
   }
 }
 
+.footer-friends {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0 0.75rem;
+  margin-bottom: 0.55rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgb(100 255 218 / 12%);
+  color: var(--light-slate);
+  font-family: var(--font-mono);
+  font-size: var(--fz-xxs);
+  line-height: 1.6;
+
+  &__label {
+    opacity: 0.6;
+  }
+
+  &__dot {
+    opacity: 0.4;
+  }
+
+  a {
+    color: var(--slate);
+    text-decoration: none;
+    transition: color 0.18s;
+
+    &:hover,
+    &:focus {
+      color: var(--green);
+    }
+  }
+}
+
 .footer-credit {
   color: var(--light-slate);
   font-family: var(--font-mono);
@@ -86,12 +128,12 @@ const { t } = useI18n()
   line-height: 1.6;
 
   .footer-repo {
-    padding: 0.625rem;
+    padding: 0.625rem 0.25rem;
   }
 
   .footer-origin {
-    display: block;
-    padding: 0 0.625rem 0.625rem;
+    display: inline;
+    padding: 0.625rem 0.25rem;
     color: var(--light-slate);
     text-decoration: underline;
     text-decoration-color: var(--dark-slate);
