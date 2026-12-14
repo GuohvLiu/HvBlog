@@ -42,3 +42,10 @@ import type { FriendIconName } from '@/config/site'
 
 defineProps<{ name: FriendIconName }>()
 </script>
+
+<style scoped>
+/* 全局给 svg 设了 fill: currentcolor，这里按线稿画，得盖回来 */
+svg {
+  fill: none;
+}
+</style>
