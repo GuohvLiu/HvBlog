@@ -27,7 +27,7 @@
       >
         {{ t('footer.credit') }}
       </a>
-      <span>· </span>
+      <span> · </span>
       <a class="footer-origin" :href="siteConfig.baseOn" target="_blank" rel="noopener noreferrer">
         {{ t('footer.basedOn') }}
       </a>
