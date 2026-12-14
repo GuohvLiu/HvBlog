@@ -48,6 +48,18 @@ export const socialLinks: SocialLink[] = [
 /** 没有地址的入口不渲染，避免出现点不开的图标 */
 export const visibleSocialLinks = socialLinks.filter((link) => link.url !== '')
 
+export interface FriendLink {
+  name: string
+  url: string
+}
+
+/** 页脚友链；门户那边还在建，地址先占着，建好就能点过去 */
+export const friendLinks: FriendLink[] = [
+  { name: 'Library', url: 'https://library.guohv.com' },
+  { name: 'Beehive', url: 'https://beehive.guohv.com' },
+  { name: '主页', url: 'https://www.guohv.com' },
+]
+
 export const email = import.meta.env.VITE_CONTACT_EMAIL || 'liu@guohv.com'
 
 /** 简历文件放在 public 下；没有素材时保持为空，导航入口自动隐藏 */
