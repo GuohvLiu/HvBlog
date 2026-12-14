@@ -57,7 +57,7 @@ export interface FriendLink {
 export const friendLinks: FriendLink[] = [
   { name: 'Library', url: 'https://library.guohv.com' },
   { name: 'Beehive', url: 'https://beehive.guohv.com' },
-  { name: '主页', url: 'https://www.guohv.com' },
+  { name: 'Home', url: 'https://www.guohv.com' },
 ]
 
 export const email = import.meta.env.VITE_CONTACT_EMAIL || 'liu@guohv.com'
