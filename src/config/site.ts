@@ -48,16 +48,20 @@ export const socialLinks: SocialLink[] = [
 /** 没有地址的入口不渲染，避免出现点不开的图标 */
 export const visibleSocialLinks = socialLinks.filter((link) => link.url !== '')
 
+export type FriendIconName = 'blog' | 'book' | 'bee' | 'home'
+
 export interface FriendLink {
   name: string
   url: string
+  /** 图标名，对应 FriendIcon 里的画法 */
+  icon: FriendIconName
 }
 
 /** 页脚友链；门户那边还在建，地址先占着，建好就能点过去 */
 export const friendLinks: FriendLink[] = [
-  { name: 'Library', url: 'https://library.guohv.com' },
-  { name: 'Beehive', url: 'https://beehive.guohv.com' },
-  { name: 'Home', url: 'https://www.guohv.com' },
+  { name: 'Library', url: 'https://library.guohv.com', icon: 'book' },
+  { name: 'Beehive', url: 'https://beehive.guohv.com', icon: 'bee' },
+  { name: 'Home', url: 'https://www.guohv.com', icon: 'home' },
 ]
 
 export const email = import.meta.env.VITE_CONTACT_EMAIL || 'liu@guohv.com'
