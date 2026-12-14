@@ -22,6 +22,7 @@ declare module 'vue' {
     ExternalIcon: typeof import('./../components/icons/ExternalIcon.vue')['default']
     FeaturedProjects: typeof import('./../components/sections/FeaturedProjects.vue')['default']
     FolderIcon: typeof import('./../components/icons/FolderIcon.vue')['default']
+    FriendIcon: typeof import('./../components/icons/FriendIcon.vue')['default']
     Hero: typeof import('./../components/sections/Hero.vue')['default']
     Jobs: typeof import('./../components/sections/Jobs.vue')['default']
     MobileMenu: typeof import('./../components/MobileMenu.vue')['default']
