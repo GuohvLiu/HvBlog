@@ -39,8 +39,7 @@ export interface SocialLink {
 }
 
 export const socialLinks: SocialLink[] = [
-  { name: 'GitHub', labelKey: 'social.github', url: 'https://github.com/GuohvLiu' },
-  { name: 'Bilibili', labelKey: 'social.bilibili', url: 'https://space.bilibili.com/487345124' },
+  { name: 'GitHub', labelKey: 'social.github', url: 'https://github.com/GuohvLiu/hvblog' },
   // 二维码图片放到 public/images/ 下，这里填 /images/wechat-qr.png
   { name: 'WeChat', labelKey: 'social.wechat', url: '' },
 ]
@@ -59,9 +58,9 @@ export interface FriendLink {
 
 /** 页脚友链；门户那边还在建，地址先占着，建好就能点过去 */
 export const friendLinks: FriendLink[] = [
-  { name: 'Library', url: 'https://library.guohv.com', icon: 'book' },
-  { name: 'Beehive', url: 'https://beehive.guohv.com', icon: 'bee' },
-  { name: 'Home', url: 'https://www.guohv.com', icon: 'home' },
+  { name: 'library', url: 'https://library.guohv.com', icon: 'book' },
+  { name: 'beehive', url: 'https://beehive.guohv.com', icon: 'bee' },
+  { name: 'home', url: 'https://www.guohv.com', icon: 'home' },
 ]
 
 export const email = import.meta.env.VITE_CONTACT_EMAIL || 'liu@guohv.com'
