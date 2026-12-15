@@ -2,7 +2,7 @@
 title: '桌面式灌装加塞机'
 order: 1
 cover: './desc.png'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/content/works/featured/TabletopFS/desc.png'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/content/works/featured/TabletopFS/desc.png'
 tech:
   - 灌装系统
   - 加塞系统

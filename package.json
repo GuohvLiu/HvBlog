@@ -1,5 +1,5 @@
 {
-  "name": "hvblog",
+  "name": "hv-blog",
   "version": "1.0.0",
   "description": "HvBlog - 个人简介、技术博客和项目介绍。",
   "type": "module",
@@ -8,11 +8,11 @@
   "author": "GuohvLiu",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GuohvLiu/hvblog.git"
+    "url": "git+https://github.com/GuohvLiu/hv-blog.git"
   },
-  "homepage": "https://github.com/GuohvLiu/hvblog#readme",
+  "homepage": "https://github.com/GuohvLiu/hv-blog#readme",
   "bugs": {
-    "url": "https://github.com/GuohvLiu/hvblog/issues"
+    "url": "https://github.com/GuohvLiu/hv-blog/issues"
   },
   "engines": {
     "node": ">=20.19.0",

@@ -1,7 +1,7 @@
 ---
 date: '2024-03-12'
 title: '普通冻存管组装设备'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/public/files/cryovial/ie-rotation-cryovial-assem.jpeg'
 external: ''
 tech:
   - 振动盘上料

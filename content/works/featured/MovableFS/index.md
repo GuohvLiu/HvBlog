@@ -2,7 +2,7 @@
 title: '移动式灌装加塞机'
 order: 2
 cover: './desc.png'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/content/works/featured/MovableFS/desc.png'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/content/works/featured/MovableFS/desc.png'
 tech:
   - 预约灭菌系统
   - 灌装加塞系统

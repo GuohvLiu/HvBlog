@@ -1,7 +1,7 @@
 ---
 date: '2016-12-15'
 title: 'Apple Watch 多类型 11 头连接器测试设备'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/3C/connects.jpeg'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/public/files/3C/connects.jpeg'
 external: ''
 tech:
   - 微针测试
