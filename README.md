@@ -135,7 +135,7 @@ npx wrangler deploy
 
 首次使用先 `npx wrangler login`，也可以在环境里设 `CLOUDFLARE_API_TOKEN` 免交互。只想校验配置不真的发出去，跑 `npx wrangler deploy --dry-run`，CI 里也是这一步。仓库里的 GitHub Actions 只做格式、类型、构建与冒烟检查，不负责发布。
 
-自定义域名在 Worker 的「域」页绑定，`blog.guohv.com` 与 `hv-blog.<子域>.workers.dev` 指向同一份资源。HSTS 在 Cloudflare 面板开启，其余响应头以 `public/_headers` 为准。
+自定义域名在 Worker 的「域」页绑定，`blog.guohv.com` 与 `hvblog.<子域>.workers.dev` 指向同一份资源。HSTS 在 Cloudflare 面板开启，其余响应头以 `public/_headers` 为准。
 
 ## 字体说明
 
