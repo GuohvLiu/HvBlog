@@ -2,7 +2,7 @@
 title: '全自动螺旋套筒镭雕机'
 order: 3
 cover: './desc.png'
-github: 'https://github.com/GuohvLiu/HvBlog/blob/main/content/works/featured/LaserMachine/desc.png'
+github: 'https://github.com/GuohvLiu/hvblog/blob/main/content/works/featured/LaserMachine/desc.png'
 tech:
   - 供料系统
   - 磁悬浮移栽

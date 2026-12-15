@@ -1,6 +1,6 @@
 # Guohv's Blog
 
-[![检查与构建](https://github.com/GuohvLiu/HvBlog/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/HvBlog/actions/workflows/ci.yml)[![License](https://img.shields.io/badge/license-MIT-5eead4?style=flat-square)](./LICENSE)[![Vue](https://img.shields.io/badge/Vue-3-5eead4?style=flat-square&logo=vue.js&logoColor=white)](https://vuejs.org/)[![Vite](https://img.shields.io/badge/Vite-8-5eead4?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)[![TypeScript](https://img.shields.io/badge/TypeScript-6-5eead4?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![检查与构建](https://github.com/GuohvLiu/hvblog/actions/workflows/ci.yml/badge.svg)](https://github.com/GuohvLiu/hvblog/actions/workflows/ci.yml)[![License](https://img.shields.io/badge/license-MIT-5eead4?style=flat-square)](./LICENSE)[![Vue](https://img.shields.io/badge/Vue-3-5eead4?style=flat-square&logo=vue.js&logoColor=white)](https://vuejs.org/)[![Vite](https://img.shields.io/badge/Vite-8-5eead4?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)[![TypeScript](https://img.shields.io/badge/TypeScript-6-5eead4?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 个人简介与技术项目展示站，仓库标识 `HvBlog`。内容写 `Markdown`，构建期生成索引并预渲染成静态页面，简体中文，支持两套强调色与离线访问。
 

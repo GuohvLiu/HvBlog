@@ -2,7 +2,7 @@
 title: 'Setp 后端标准框架'
 order: 2
 cover: './desc.png'
-github: 'https://github.com/GuohvLiu/Setp'
+github: 'https://github.com/GuohvLiu/setp'
 tech:
   - nodejs
   - Express

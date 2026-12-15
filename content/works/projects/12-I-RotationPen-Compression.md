@@ -1,7 +1,7 @@
 ---
 date: '2025-07-25'
 title: '内旋式笔式注射器组装压合一体机'
-github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/pen/i-r-pen.jpeg'
+github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/pen/i-r-pen.jpeg'
 external: ''
 tech:
   - 便捷搬运

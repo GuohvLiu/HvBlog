@@ -2,7 +2,7 @@
 title: '笔式注射器组装监测设备'
 order: 4
 cover: './desc.png'
-github: 'https://github.com/GuohvLiu/HvBlog/blob/main/content/works/featured/PenSyringe/desc.png'
+github: 'https://github.com/GuohvLiu/hvblog/blob/main/content/works/featured/PenSyringe/desc.png'
 tech:
   - 回转平台
   - 压力监测

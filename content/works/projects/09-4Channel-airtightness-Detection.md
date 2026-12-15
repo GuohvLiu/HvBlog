@@ -1,7 +1,7 @@
 ---
 date: '2024-05-08'
 title: '培养瓶四通道气密测试'
-github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/culture/flask-products.jpeg'
+github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/culture/flask-products.jpeg'
 external: ''
 tech:
   - 气密检测

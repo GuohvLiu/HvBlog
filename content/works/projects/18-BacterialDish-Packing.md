@@ -1,7 +1,7 @@
 ---
 date: '2025-10-12'
 title: '细菌培养皿全自动包装机'
-github: 'https://github.com/GuohvLiu/HvBlog/blob/main/public/files/culture/bacterial-dish.jpeg'
+github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/culture/bacterial-dish.jpeg'
 external: ''
 tech:
   - 模具下料机械手
