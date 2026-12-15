@@ -1,7 +1,7 @@
 ---
 date: '2025-07-30'
 title: '内旋式笔式注射器蓄力簧组件蓄力组装机'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/pen/i-r-pen.jpeg'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pen/i-r-pen.jpeg'
 external: ''
 tech:
   - 便捷搬运

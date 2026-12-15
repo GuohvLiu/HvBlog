@@ -1,7 +1,7 @@
 ---
 date: '2023-12-20'
 title: '重复性注射笔零部件组装线'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/pen/RepetitivePen-parts.jpeg'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pen/RepetitivePen-parts.jpeg'
 external: ''
 tech:
   - 振动盘上料

@@ -1,7 +1,7 @@
 ---
 date: '2025-07-11'
 title: '滴盖超声波熔模焊接组装设备'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/pipe/drip-cap.jpeg'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pipe/drip-cap.jpeg'
 external: ''
 tech:
   - 振动盘上料

@@ -16,7 +16,7 @@ export type AppThemeId = (typeof APP_THEMES)[number]['id']
 export const DEFAULT_THEME: AppThemeId = 'turquoise'
 
 /** 记住用户选择的主题，浏览器侧持久化 */
-export const THEME_STORAGE_KEY = 'hvblog.theme'
+export const THEME_STORAGE_KEY = 'hv-blog.theme'
 
 /** 改名前存下的值，读到就落到对应的新主题，不让老访客被重置 */
 export const LEGACY_THEME_IDS: Record<string, AppThemeId> = {

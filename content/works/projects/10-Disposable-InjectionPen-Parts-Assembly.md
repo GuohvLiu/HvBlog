@@ -1,7 +1,7 @@
 ---
 date: '2024-10-16'
 title: '一次性注射笔零部件组装线'
-github: 'https://github.com/GuohvLiu/hvblog/blob/main/public/files/pen/disposablePen-parts.jpeg'
+github: 'https://github.com/GuohvLiu/hv-blog/blob/main/public/files/pen/disposablePen-parts.jpeg'
 external: ''
 tech:
   - 凸轮驱动
