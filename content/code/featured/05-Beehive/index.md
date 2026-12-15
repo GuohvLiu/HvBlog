@@ -2,7 +2,7 @@
 title: 'Beehive 蜂巢授权平台'
 order: 5
 cover: './desc.png'
-github: 'https://github.com/GuohvLiu/Beehive'
+github: 'https://github.com/GuohvLiu/beehive'
 tech:
   - Vue 3
   - hono

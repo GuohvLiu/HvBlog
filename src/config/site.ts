@@ -6,7 +6,7 @@ export const siteConfig = {
   description: import.meta.env.VITE_APP_DESCRIPTION || 'HvBlog —— 个人简介、技术博客和项目介绍。',
   author: 'Guohv Liu',
   url: (import.meta.env.VITE_SITE_URL || 'https://example.com').replace(/\/+$/, ''),
-  repository: 'https://github.com/GuohvLiu/HvBlog',
+  repository: 'https://github.com/GuohvLiu/hvblog',
   defaultLocale: DEFAULT_LOCALE as AppLocale,
   locales: APP_LOCALES,
   baseOn: 'https://github.com/bchiang7/v4',
