@@ -47,7 +47,7 @@ export const socialLinks: SocialLink[] = [
 /** 没有地址的入口不渲染，避免出现点不开的图标 */
 export const visibleSocialLinks = socialLinks.filter((link) => link.url !== '')
 
-export type FriendIconName = 'blog' | 'book' | 'bee' | 'home'
+export type FriendIconName = 'blog' | 'book' | 'bee' | 'pdf' | 'turtle' | 'home'
 
 export interface FriendLink {
   name: string
@@ -56,10 +56,12 @@ export interface FriendLink {
   icon: FriendIconName
 }
 
-/** 页脚友链；门户那边还在建，地址先占着，建好就能点过去 */
+/** 页脚友链；名字全小写，四站写法一致，换了站也不用重新认 */
 export const friendLinks: FriendLink[] = [
   { name: 'library', url: 'https://library.guohv.com', icon: 'book' },
   { name: 'beehive', url: 'https://beehive.guohv.com', icon: 'bee' },
+  { name: 'omni pdf', url: 'https://omni.guohv.com', icon: 'pdf' },
+  { name: 'snap turtle', url: 'https://snap.guohv.com', icon: 'turtle' },
   { name: 'home', url: 'https://www.guohv.com', icon: 'home' },
 ]
 
