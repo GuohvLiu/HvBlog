@@ -61,7 +61,7 @@ export const friendLinks: FriendLink[] = [
   { name: 'library', url: 'https://library.guohv.com', icon: 'book' },
   { name: 'beehive', url: 'https://beehive.guohv.com', icon: 'bee' },
   { name: 'omni pdf', url: 'https://omni.guohv.com', icon: 'pdf' },
-  { name: 'snap turtle', url: 'https://snap.guohv.com', icon: 'turtle' },
+  { name: 'turtle', url: 'https://turtle.guohv.com', icon: 'turtle' },
   { name: 'home', url: 'https://www.guohv.com', icon: 'home' },
 ]
 
