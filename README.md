@@ -133,7 +133,14 @@ npm run build
 npx wrangler deploy
 ```
 
-首次使用先 `npx wrangler login`，也可以在环境里设 `CLOUDFLARE_API_TOKEN` 免交互。只想校验配置不真的发出去，跑 `npx wrangler deploy --dry-run`，CI 里也是这一步。仓库里的 GitHub Actions 只做格式、类型、构建与冒烟检查，不负责发布。
+首次使用先 `npx wrangler login`，也可以在环境里设 `CLOUDFLARE_API_TOKEN` 免交互。只想校验配置不真的发出去，跑 `npx wrangler deploy --dry-run`，CI 里也是这一步。
+
+### 仓库侧
+
+- `main` 是线上，挂了规则集 `protect-main`：不能直推、不能强推、不能删，改动先推 `develop` 再开 PR 合并，合并那一刻 Workers Builds 才会构建生产版本。
+- `develop` 与 PR 都只走预览构建，线上不动。预览块在 `wrangler.jsonc` 的 `previews` 里，删了分支构建会在部署阶段报配置错误。
+- `.github/workflows/ci.yml` 只做检查，所以 Actions 的 Workflow permissions 保持默认的只读就够，仓库里不需要放任何 Secret 或变量——构建是 Cloudflare 那边拉的代码，不经过 Actions。
+- 构建变量改在控制台：Workers & Pages → 这个 Worker → 设置 → 构建 → 变量与密钥。改完想立刻生效就手动发一次。
 
 自定义域名在 Worker 的「域」页绑定，`blog.guohv.com` 与 `hvblog.<子域>.workers.dev` 指向同一份资源。HSTS 在 Cloudflare 面板开启，其余响应头以 `public/_headers` 为准。
 
